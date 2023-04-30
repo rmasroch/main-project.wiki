@@ -1,2 +1,2 @@
-* Sample wiki
-** Study git
+# Sample wiki
+## Study git
